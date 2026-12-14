@@ -10,7 +10,7 @@ Desenvolvo interfaces web com foco em navegação, integração com APIs e teste
 
 ### Meu PC em Jogo
 
-<img src="./assets/projeto-meu-pc-em-jogo.png" width="100%" alt="Faixa azul com desenho de um gráfico de desempenho.">
+<img src="./assets/projeto-meu-pc-em-jogo-faixa.png" width="100%" alt="Faixa azul com desenho de um gráfico de desempenho.">
 
 Simulador para comparar hardware com requisitos de jogos e consultar benchmarks.
 
@@ -21,7 +21,7 @@ Simulador para comparar hardware com requisitos de jogos e consultar benchmarks.
 
 ### URBS
 
-<img src="./assets/projeto-urbs.png" width="100%" alt="Faixa azul-violeta com um marcador sobre linhas de mapa.">
+<img src="./assets/projeto-urbs-faixa.png" width="100%" alt="Faixa azul-violeta com um marcador sobre linhas de mapa.">
 
 Projeto acadêmico em dupla para registrar ocorrências de infraestrutura urbana em Montes Claros.
 
@@ -32,7 +32,7 @@ Projeto acadêmico em dupla para registrar ocorrências de infraestrutura urbana
 
 ### DeskFlow
 
-<img src="./assets/projeto-deskflow.png" width="100%" alt="Faixa rosa com um desenho de três colunas de chamados.">
+<img src="./assets/projeto-deskflow-faixa.png" width="100%" alt="Faixa rosa com um desenho de três colunas de chamados.">
 
 Protótipo de help desk com dados fictícios, filas de chamados e painéis por perfil.
 
